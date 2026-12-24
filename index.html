@@ -4,10 +4,13 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="moamed16 - ابحث عن كل ما تريد">
+  <meta name="theme-color" content="#1769e0">
+
   <title>moamed16 | محرك البحث</title>
+
   <link rel="stylesheet" href="style.css">
-</head><link rel="manifest" href="manifest.webmanifest">
-<meta name="theme-color" content="#1769e0">
+  <link rel="manifest" href="manifest.webmanifest">
+</head>
 <body>
   <main class="page">
     <header class="brand" aria-label="moamed16">
@@ -15,7 +18,8 @@
       <p>ابحث عن كل ما تريد</p>
     </header>
 
-    <form id="searchForm" class="search-form" action="https://www.google.com/search" method="get">
+    <form id="searchForm" class="search-form"
+          action="https://www.google.com/search" method="get">
       <label class="sr-only" for="searchInput">اكتب كلمات البحث</label>
       <span class="search-icon" aria-hidden="true">⌕</span>
       <input id="searchInput" name="q" type="search"
@@ -26,6 +30,7 @@
     <p class="hint">اكتب كلمة أو سؤالاً، ثم اضغط على زر «بحث».</p>
     <footer>moamed16 <span>·</span> محرك بحثك الخاص</footer>
   </main>
+
   <script src="script.js"></script>
 </body>
 </html>
