@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="moamed16 - ابحث عن كل ما تريد">
+  <title>moamed16 | محرك البحث</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page">
+    <header class="brand" aria-label="moamed16">
+      <div class="logo"><span>moamed</span><strong>16</strong></div>
+      <p>ابحث عن كل ما تريد</p>
+    </header>
+
+    <form id="searchForm" class="search-form" action="https://www.google.com/search" method="get">
+      <label class="sr-only" for="searchInput">اكتب كلمات البحث</label>
+      <span class="search-icon" aria-hidden="true">⌕</span>
+      <input id="searchInput" name="q" type="search"
+             placeholder="اكتب ما تريد البحث عنه..." autocomplete="off" required>
+      <button type="submit">بحث</button>
+    </form>
+
+    <p class="hint">اكتب كلمة أو سؤالاً، ثم اضغط على زر «بحث».</p>
+    <footer>moamed16 <span>·</span> محرك بحثك الخاص</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
